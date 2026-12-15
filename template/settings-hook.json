@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"<ПУТЬ_TOOLS_СЛЭШИ>/kb-check/stop-hook.js\"",
+            "timeout": 60,
+            "statusMessage": "Проверка базы знаний (kb-check)…"
+          }
+        ]
+      }
+    ]
+  }
+}
